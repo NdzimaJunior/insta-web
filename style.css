@@ -1,0 +1,202 @@
+
+/* GENERAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.animated-bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(-45deg, #833ab4, #fd1d1d, #fcb045, #405de6);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+  z-index: 0;
+  opacity: 0.25;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-content {
+  z-index: 1;
+  max-width: 90%;
+}
+
+.image-glow {
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(255,255,255,0.3);
+  display: inline-block;
+  margin-bottom: 25px;
+  transition: transform 0.4s ease;
+}
+
+.image-glow:hover {
+  transform: scale(1.05);
+}
+
+.main-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255,255,255,0.4);
+}
+
+/* QUOTE BOX */
+.quote-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto 10px auto;
+  backdrop-filter: blur(10px);
+}
+
+.quote {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #f1f1f1;
+  text-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+.desc {
+  font-size: 1rem;
+  color: #e0e0e0;
+  margin-top: 10px;
+}
+
+/* FAVORITES SECTION */
+.favorites {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #121212, #181818);
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  background: linear-gradient(to right, #ff9966, #ff5e62);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+
+.fav-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.fav-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 20px;
+  width: 250px;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.fav-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+.fav-card img {
+  width: 100%;
+  height: 280px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.fav-card h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.fav-card p span {
+  color: #ffcc70;
+}
+
+/* FOOTER */
+footer {
+  background: #0a0a0a;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.insta-logo {
+  width: 180px; /* bigger sponsor image */
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.insta-logo:hover {
+  transform: scale(1.05);
+}
+
+footer p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .main-img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .quote {
+    font-size: 1rem;
+  }
+
+  .fav-card {
+    width: 90%;
+  }
+
+  .title {
+    font-size: 1.7rem;
+  }
+
+  .insta-logo {
+    width: 150px;
+  }
+}
